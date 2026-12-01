@@ -25,4 +25,3 @@ emp.person_info("Omkar",20)
 emp.company_info("Google","Mumbai")
 emp.Employee_info(10000000,"All")
 
-                      

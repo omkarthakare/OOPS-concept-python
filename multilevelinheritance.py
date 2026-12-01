@@ -18,7 +18,7 @@ s1 = Sportscar()
 s1.vehicle_info()
 s1.car_info()
 s1.sportscar_info()
-
+#-------------------------------------------------------------------
 # class family:
 #     def family_info(self):
 #         print("Sansaar")
@@ -41,5 +41,4 @@ s1.sportscar_info()
 # s.mother_info()
 # s.son_info()
 
-
-
+#---------------------------------------------------------------------
