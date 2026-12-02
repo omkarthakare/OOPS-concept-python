@@ -1,13 +1,15 @@
 class Employee:
-    def __init__(self, emp_id, name, department):
+    def __init__(self, emp_id, name, department,salary):
         self.emp_id = emp_id
         self.name = name
         self.department = department
+        self.salary = salary
 
     def display(self):
         print("Employee ID:", self.emp_id)
         print("Employee Name:", self.name)
         print("Department:", self.department)
+        print("Salary:",self.salary)
         print()
 
 
@@ -15,8 +17,8 @@ class EmployeeManagementSystem:
     def __init__(self):
         self.Employeelist = []
 
-    def add_Employee(self, emp_id, name, department):
-        employee = Employee(emp_id, name, department)
+    def add_Employee(self, emp_id, name, department,salary):
+        employee = Employee(emp_id, name, department,salary)
         self.Employeelist.append(employee)
         print("Employee added successfully!")
 
@@ -61,8 +63,9 @@ def main():
             emp_id = int(input("Enter Employee ID: "))
             name = input("Enter Employee Name: ")
             department = input("Enter Department: ")
+            salary = int(input("Enter Salary:"))
 
-            system.add_Employee(emp_id, name, department)
+            system.add_Employee(emp_id, name, department,salary)
 
         elif choice == 2:
             emp_id = int(input("Enter Employee ID to find: "))
